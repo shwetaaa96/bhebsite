@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>shweta dudhe — Portfolio</title>
+    <!-- Google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a class="logo" href="#">shweta dudhe</a>
+        <nav class="nav" id="nav">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="accent">shweta dudhe</span></h1>
+          <p class="lead">Electrical Engineering student at NITP — Roll: 2502096. I build clean interfaces and learn full-stack development.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#contact">Get In Touch</a>
+            <a class="ghost" href="https://github.com/shwetaaa96" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- Simple card with quick info -->
+          <div class="card">
+            <h3>Quick Info</h3>
+            <ul class="info-list">
+              <li><strong>College:</strong> NITP</li>
+              <li><strong>Branch:</strong> EE</li>
+              <li><strong>Email:</strong> <a href="mailto:shwetadudhe44@gmail.com">shwetadudhe44@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="section container about">
+      <h2>About Me</h2>
+      <p>
+        I'm an Electrical Engineering student at NITP (Roll: 2502096) with a passion for writing clean code and learning modern web technologies.
+        I enjoy solving problems with C, styling interfaces with CSS, and building tools with Python.
+      </p>
+    </section>
+
+    <!-- Skills Grid -->
+    <section id="skills" class="section container skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <!-- Each skill is a card to keep layout consistent and visually appealing -->
+        <div class="skill-card">C</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">Python</div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container contact">
+      <h2>Contact</h2>
+      <p>Send a message — I'll reply as soon as I can.</p>
+
+      <!-- Contact form: simple, beginner-friendly; uses mailto via JavaScript -->
+      <form id="contactForm" class="contact-form">
+        <label>
+          Your name
+          <input type="text" id="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Your email
+          <input type="email" id="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Message
+          <textarea id="message" rows="5" placeholder="Hi shweta, ..." required></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="btn" type="submit">Send</button>
+          <a class="ghost" href="mailto:shwetadudhe44@gmail.com">Or email directly</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> shweta dudhe — Built with HTML, CSS & JavaScript</p>
+        <div class="social">
+          <a href="https://github.com/shwetaaa96" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
